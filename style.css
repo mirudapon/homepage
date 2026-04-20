@@ -199,7 +199,7 @@ body {
 
 /* Info Cards */
 .info-cards {
-  display: grid;
+  display: none;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
   margin-bottom: 24px;
@@ -582,27 +582,12 @@ body {
 }
 
 /* Responsive */
-@media (max-width: 640px) {
-  .container {
-    padding: 40px 16px 30px;
-  }
-}
-
 @media (max-width: 400px) {
-  .info-cards {
-    grid-template-columns: 1fr;
-  }
-
-  .weather-temp,
-  .time {
-    font-size: 28px;
-  }
-
   .avatar {
     width: 80px;
     height: 80px;
   }
-
+  
   .avatar-text {
     font-size: 28px;
   }
@@ -656,6 +641,7 @@ body {
   }
   
   .info-cards {
+    display: grid;
     margin-bottom: 32px;
   }
   
