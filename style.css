@@ -468,6 +468,7 @@ body {
 .social-links {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 12px;
   margin-top: 24px;
 }
@@ -507,9 +508,9 @@ body {
 }
 
 .social-item {
-...
   width: 50px;
   height: 50px;
+  flex-shrink: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
